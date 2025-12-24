@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Limbus Company — My Favourite Hobby</title>
+<link rel="stylesheet" href="indexstyle.css">
+
+</head>
+<body id="top"></body>
+<body>
+
+<header class="top-header">
+    <div class="logo">My Hobby</div>
+    <ul class="nav-links">
+        <li><a href="homepage.html">Homepage</a></li>
+        <li><a href="index.html">Limbus Company</a></li>
+        <li><a href="Feelings.html">Library Of Ruina</a></li>
+        <li><a href="music.html">Music</a></li>
+       
+    </ul>
+</header>
+
+<div class="hero-top">
+    <h2>Welcome, Executive Manager and Patron Librarian</h2>
+    <p>This webpage is dedicated to my <strong>Hobbys</strong>.</p>
+</div>
+
+<div class="top-glass">
+
+<section>
+<h2>Why I Love Limbus Company</h2>
+<p>The game blends psychological horror, stylish art, frantic combat, and emotional storytelling.
+    Lots of beautiful artworks, character development and also the fact that they don't forget
+    or leave any character behind when movint to a new chapter, they actually remember them and mention them from time to time.
+</p>
+</section>
+
+<header><h1>SINNERS</h1></header>
+<p>The game consists of main 13 character, you playing as the manager named "Dante" managing the 12 other sinners
+    in battles that you fight in the game. Another important figure is Vergilius, the guide that only gets involved
+    when the fights seems unwinnable for the sinners and the manager. Each sinners are unique, which is what I really like about this game.
+</p>
+<div class="hero-bottom"></div>
+
+<section>
+<h2>EXTRACTION SYSTEM</h2>
+<P> My favourite part about this hobby actually</P>
+  <img src="LimbusCompany_Guide_BeginnersGuide_EN3.jpg" alt="Description of image" id="spotlightBtn">
+  <P> Here are some of the characters I like, I think they're really cool.</P>
+    <div id="spotlightResult"></div>
+    <div class="card-container">
+
+        <div class="card">
+            <img src="800px-DanteArt.jpg" alt="Dante">
+            <h3>Dante</h3>
+            <p>The mysterious manager with a clock for a head—literally.</p>
+        </div>
+
+        <div class="card">
+            <img src="YiSangArt.png" alt="Yi Sang">
+            <h3>Yi Sang</h3>
+            <p>A quiet, elegant poet with some of the coolest E.G.O designs.</p>
+        </div>
+
+        <div class="card">
+            <img src="Honglufull.jpg" alt="Hong Lu">
+            <h3>Hong Lu</h3>
+            <p>Smooth, cheerful, and absurdly powerful depending on his identity.</p>
+        </div>
+
+    </div>
+    
+</section>
+
+<section>
+    <h2>Fun Facts</h2>
+
+    <div class="accordion">Click to expand fun facts</div>
+    <div class="panel">
+        <p>• I Love IshQueg.</p>
+        <p>• I love Yi Sang x Hong Lu.</p>
+        <p>• This game have lesbian ship so I play.</p>
+        <p>• I like this game because of it's ost too.</p>
+    </div>
+</section>
+</div>
+</section>
+
+</div>
+
+<footer>
+    Limbus Company™ 
+    <a href="javascript:void(0)" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+        Back to top
+    </a>
+</footer>
+
+
+</div>
+
+
+<script>
+    const accordion = document.querySelector(".accordion");
+    const panel = document.querySelector(".panel");
+
+    accordion.addEventListener("click", () => {
+        panel.style.maxHeight = panel.style.maxHeight ? null : panel.scrollHeight + "px";
+    });
+
+    const sinners = [ "Yi Sang", "Hong Lu", "Gregor", "Faust", "Don Quixote",
+    "Ryoshu", "Ishmael", "Heathcliff", "Muersalt", "Sinclair", "Rodion", "Outis"];
+
+    const spotlight = document.getElementById("spotlightResult");
+
+    document.getElementById("spotlightBtn").addEventListener("click", () => {
+        const picked = sinners[Math.floor(Math.random() * sinners.length)];
+        spotlight.textContent = " EXTRACTION: " + picked + "!";
+    });
+</script>
+
+</body>
+</html>

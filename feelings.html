@@ -1,0 +1,139 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — My Thoughts on Limbus Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="spotlight" id="spotlight"></div>
+
+<img src="ejuwruqq1bqf1-removebg-preview.png" class="floating-page" style="left:10%;">
+<img src="ejuwruqq1bqf1-removebg-preview.png" class="floating-page" style="left:70%; animation-duration:35s;">
+
+<header class="top-header">
+    <div class="logo">My Hobby</div>
+    <ul class="nav-links">
+        <li><a href="homepage.html">homepage</a></li>
+        <li><a href="index.html">Limbus Company</a></li>
+        <li><a href="Feelings.html">Library Of Ruina</a></li>
+        <li><a href="music.html">Music</a></li>
+        
+    
+    </ul>
+</header>
+
+<div class="top-glass">
+
+<section>
+    <img class="section-image" src="ejuwruqq1bqf1-removebg-preview.png" onclick="openBook()">
+</section>
+
+<section class="decorated-section">
+    <h2>Ingame Artworks And Story Telling</h2>
+    <p>The art work are beautifully drawn and I really like the art style they used in this game.
+       It's simple but not too simple, not overcomplicated, just like other projectmoon games.</p>
+<div class="angelaspeech">
+      <img 
+    src="fud75zthdv171.jpg" 
+    alt="Library of Ruina Dialogue"
+    style="
+        width: 100%;
+        margin-top: 30px;
+        border-radius: 6px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    "
+>
+</div>
+<p>High quality lore and story telling, with dailogue choices. Which is really interactive and what I love to see in games.</p>
+<p>Also here is some of the E.G.O. I really like</p>
+    <div class="ego-grid">
+  
+        <div class="ego1" onclick="showDialogue('Angela','This E.G.O resonates strongly.')"> <img src='Abnopage_Request.png' alt= "magicbullet" id="magic"> Magic Bullet</div>
+        <div class="ego2" onclick="showDialogue('Angela','A dangerous choice, Librarian.')"> <img src='CardT3FArt.png'alt="xiaoego"> Nine Sons Of The Dragons</div>
+        <div class="ego3" onclick="showDialogue('Angela','Proceed with caution.')"><img src='CardTheSwordSharpenedwithTearsArt.png'alt="xiaoego"> Knight Of Despair</div>
+    </div>
+</section>
+
+<section>
+    <h2>Abnormality Encounter/Combat System</h2>
+    <p>I really like playing this game as my hobby because it's just super fun, it has never been boring to me.</p> 
+       <p>And it's because things like these that make it not boring!
+    </p>
+    <img class="section-image" src="MicrosoftTeams-image-8-900x506.jpg" onclick="openChoice()">
+</section>
+
+<footer>
+    Limbus Company™ 
+    <a href="javascript:void(0)" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">Back to top</a>
+</footer>
+
+</div>
+
+<div class="choice-box" id="choiceBox">
+    <div class="choice-inner">
+        <h3>Abnormality Encounter</h3>
+        <p>Make your choice.</p>
+        <button onclick="closeChoice()">Accept Risk</button>
+        <button onclick="closeChoice()">Refuse</button>
+    </div>
+</div>
+
+<div class="book-overlay" id="bookOverlay" onclick="closeBook()">
+    <div class="book">
+        <div class="page"></div>
+        <div class="page"></div>
+    </div>
+</div>
+
+<div class="dialogue-box" id="dialogueBox">
+    <div class="dialogue-name" id="dialogueName"></div>
+    <div id="dialogueText"></div>
+</div>
+
+<script>
+    document.addEventListener("mousemove", e => {
+        spotlight.style.left = e.clientX - 150 + "px";
+        spotlight.style.top = e.clientY - 150 + "px";
+    });
+
+    function openChoice() {
+        document.getElementById("choiceBox").style.display = "flex";
+    }
+
+    function closeChoice() {
+        document.getElementById("choiceBox").style.display = "none";
+    }
+
+    function openBook() {
+        document.getElementById("bookOverlay").style.display = "flex";
+    }
+
+    function closeBook() {
+        document.getElementById("bookOverlay").style.display = "none";
+    }
+
+    function showDialogue(name, text) {
+        document.getElementById("dialogueName").innerText = name;
+        document.getElementById("dialogueText").innerText = text;
+        document.getElementById("dialogueBox").style.display = "block";
+        setTimeout(() => {
+            document.getElementById("dialogueBox").style.display = "none";
+        }, 4000);
+    }
+
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+        sections.forEach(sec => {
+            if (sec.getBoundingClientRect().top < window.innerHeight - 100) {
+                sec.classList.add("visible");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
